@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "sava12.aternos.me
+    "ip": "sava12.aternos.me",
     "port": 36040,
     "version": "26.4",
     "try-creative": false
