@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.site",
-    "port": 25565,
+    "ip": "sava12.aternos.me:36040",
+    "port": 36040,
     "version": "1.20.1",
     "try-creative": false
   },
